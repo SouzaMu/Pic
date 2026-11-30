@@ -15,3 +15,8 @@
   from = "/barbearia"
   to = "/barbearia/"
   status = 301
+
+[[redirects]]
+  from = "/brasa-e-terra"
+  to = "/brasa-e-terra/"
+  status = 301

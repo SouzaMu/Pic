@@ -1,6 +1,10 @@
 # Portfólio de Murillo Souza
 
-O portfólio fica em `public/`. O projeto Régua & Machado pode ser acessado pelo cartão de projetos ou diretamente em `/barbearia/`.
+O portfólio fica em `public/`. O projeto Régua & Machado pode ser acessado pelo cartão de projetos ou diretamente em `/barbearia/`. A demonstração Brasa & Terra está em `/brasa-e-terra/`.
+
+## Demonstração Brasa & Terra
+
+O código do site de restaurante está em `public/brasa-e-terra/`. A página usa HTML, Tailwind CSS e JavaScript para mostrar um cardápio com filtros e favoritos, uma pré-seleção de pratos com total estimado e uma simulação de reserva. A lista pode ser compartilhada com um destinatário escolhido pelo visitante no WhatsApp, mas o site não envia pedidos nem confirma reservas reais. Favoritos e pré-seleção duram até recarregar a página.
 
 ## Demonstração da barbearia
 
@@ -22,4 +26,4 @@ Execute `npm test` para validar as regras de agendamento e caixa, e `npm run typ
 
 `netlify.toml` publica apenas `public/`, mantendo código do servidor, anexos e arquivos de banco fora da pasta pública. A função atende em `/api/barbearia`.
 
-Esta adaptação está no repositório conectado ao portfólio. O link de `SouzaMu/Pic` aponta para o projeto original; ele não é sincronizado automaticamente com este repositório.
+O código do portfólio e das duas demonstrações está no repositório conectado `SouzaMu/Pic`. O cartão Brasa & Terra aponta diretamente para a pasta do restaurante no GitHub.
