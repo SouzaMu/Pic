@@ -2,6 +2,10 @@
 
 O portfólio fica em `public/`. O projeto Régua & Machado pode ser acessado pelo cartão de projetos ou diretamente em `/barbearia/`.
 
+## Demonstração do restaurante
+
+O projeto Brasa & Terra está na seção Projetos e pode ser acessado diretamente em `/brasa-e-terra/`. A demonstração inclui cardápio interativo, favoritos, pré-seleção de pratos e simulação de reservas, sem criar pedidos ou reservas reais.
+
 ## Demonstração da barbearia
 
 A versão web foi adaptada do projeto acadêmico PHP/MySQL enviado, cujo código original está em https://github.com/SouzaMu/Pic. Preserva os seis serviços, preços, durações e profissionais do catálogo limpo, sem importar clientes, movimentações, credenciais ou dados pessoais do arquivo enviado.
