@@ -1,6 +1,6 @@
 # Portfólio de Murillo Souza
 
-O portfólio fica em `public/`. O projeto Régua & Machado pode ser acessado pelo cartão de projetos ou diretamente em `/barbearia/`. A demonstração Brasa & Terra está em `/brasa-e-terra/`.
+O portfólio fica em `public/`. O projeto Régua & Machado pode ser acessado pelo cartão de projetos ou diretamente em `/barbearia/`. O Brasa & Terra aparece em destaque na seção Projetos e pode ser acessado diretamente em `/brasa-e-terra/`.
 
 ## Demonstração Brasa & Terra
 
