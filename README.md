@@ -1,6 +1,3 @@
-# Portfólio de Murillo Souza
-
-O portfólio fica em `public/`. O projeto Régua & Machado pode ser acessado pelo cartão de projetos ou diretamente em `/barbearia/`.
 
 ## Demonstração da barbearia
 
