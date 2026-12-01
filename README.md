@@ -22,4 +22,4 @@ Execute `npm test` para validar as regras de agendamento e caixa, e `npm run typ
 
 `netlify.toml` publica apenas `public/`, mantendo código do servidor, anexos e arquivos de banco fora da pasta pública. A função atende em `/api/barbearia`.
 
-Esta adaptação está no repositório conectado ao portfólio. O link de `SouzaMu/Pic` aponta para o projeto original; ele não é sincronizado automaticamente com este repositório.
+Esta adaptação está no repositório conectado ao portfólio. O link de `SouzaMu/barbearia` aponta para o projeto original; ele não é sincronizado automaticamente com este repositório.
