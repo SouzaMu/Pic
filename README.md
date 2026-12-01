@@ -4,7 +4,7 @@ O portfólio fica em `public/`. O projeto Régua & Machado pode ser acessado pel
 
 ## Demonstração da barbearia
 
-A versão web foi adaptada do projeto acadêmico PHP/MySQL enviado, cujo código original está em https://github.com/SouzaMu/Pic. Preserva os seis serviços, preços, durações e profissionais do catálogo limpo, sem importar clientes, movimentações, credenciais ou dados pessoais do arquivo enviado.
+A versão web foi adaptada do projeto acadêmico PHP/MySQL enviado, cujo código original está em https://github.com/SouzaMu/barbearia. Preserva os seis serviços, preços, durações e profissionais do catálogo limpo, sem importar clientes, movimentações, credenciais ou dados pessoais do arquivo enviado.
 
 A demonstração permite cadastrar nomes fictícios, agendar múltiplos serviços, filtrar a agenda por data e profissional, atualizar status, receber o valor integral de um atendimento e registrar entradas e saídas no caixa. Valores são armazenados em centavos, e o servidor determina preços e duração. As transações serializam alterações da mesma demonstração para evitar conflitos de horário e recebimentos duplicados.
 
